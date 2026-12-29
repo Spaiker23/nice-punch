@@ -1,4 +1,9 @@
 <p align="center">
+  <a href="README.md"><img src="ru-current.png" width="118" alt="Русский"></a>
+  <a href="English.md"><img src="en.png" width="118" alt="English"></a>
+</p>
+
+<p align="center">
   <img src="cover.png" width="100%" alt="Nice Punch — Абрамс и Грейвс">
 </p>
 
