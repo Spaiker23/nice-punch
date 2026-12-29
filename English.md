@@ -22,8 +22,8 @@
 <p>Graves has already dug your grave. To make it out of the cemetery, you’ll have to survive seven waves and defeat the Midboss. Play as Abrams, collect souls and choose how to spend them. When you run out of ammo, remember that heavy book in your left hand.</p>
 
 <p align="center">
-  <a href="graves.png"><img src="graves.png" width="49%" alt="Graves threatens Abrams in the opening cutscene"></a>
-  <a href="ghouls.png"><img src="ghouls.png" width="49%" alt="Ghouls surround Abrams"></a>
+  <a href="graves-en.png"><img src="graves-en.png" width="49%" alt="Graves threatens Abrams in the opening cutscene"></a>
+  <a href="ghouls-en.png"><img src="ghouls-en.png" width="49%" alt="Ghouls surround Abrams"></a>
 </p>
 
 <h2>What happens when you press <kbd>3</kbd>?</h2>
@@ -31,8 +31,8 @@
 <p>You enter <strong>Anime Mode</strong>. Time slows down and you get to power up one move. Try letting the ghouls close in, then hold <kbd>Q</kbd>. Abrams charges through the crowd, launches his enemies into the air and finishes them off with a flurry of punches.</p>
 
 <p align="center">
-  <a href="abrams.png"><img src="abrams.png" width="49%" alt="Abrams winds up with his book in Anime Mode"></a>
-  <a href="combo.png"><img src="combo.png" width="49%" alt="Abrams hits airborne ghouls with a 22-hit combo"></a>
+  <a href="abrams-en.png"><img src="abrams-en.png" width="49%" alt="Abrams winds up with his book in Anime Mode"></a>
+  <a href="combo-en.png"><img src="combo-en.png" width="49%" alt="Abrams hits airborne ghouls with a 22-hit combo"></a>
 </p>
 
 <h2>Ready to take on an elite?</h2>
@@ -40,20 +40,20 @@
 <p>Between waves, open the chest and choose who enters the arena next. Press <kbd>F</kbd> for a regular wave or <kbd>G</kbd> to add a mini-boss. You’ll see the reward before the fight starts. Want to see your opponent in action first? Press <kbd>J</kbd>.</p>
 
 <p align="center">
-  <a href="gutter-ghoul.jpg"><img src="gutter-ghoul.jpg" width="49%" alt="Gutter Ghoul III — 1110 HP"></a>
-  <a href="flask.png"><img src="flask.png" width="49%" alt="Specimen — 1175 HP"></a>
+  <a href="gutter-ghoul-en.png"><img src="gutter-ghoul-en.png" width="49%" alt="Gutter Ghoul III — 1110 HP"></a>
+  <a href="flask-en.png"><img src="flask-en.png" width="49%" alt="Specimen — 1175 HP"></a>
 </p>
 
 <p align="center">
-  <a href="spore.jpg"><img src="spore.jpg" width="49%" alt="Spore Lord — 1210 HP"></a>
-  <a href="puppeteer.jpg"><img src="puppeteer.jpg" width="49%" alt="Stage Hand III — 1965 HP"></a>
+  <a href="spore-en.png"><img src="spore-en.png" width="49%" alt="Spore Lord — 1210 HP"></a>
+  <a href="puppeteer-en.png"><img src="puppeteer-en.png" width="49%" alt="Stage Hand III — 1965 HP"></a>
 </p>
 
 <h2>Can you beat the Midboss?</h2>
 
 <p align="center">
-  <a href="guardian.png"><img src="guardian.png" width="49%" alt="The Midboss fires a beam at Abrams"></a>
-  <a href="shot.png"><img src="shot.png" width="49%" alt="Abrams charges up a shot in Anime Mode"></a>
+  <a href="guardian-en.png"><img src="guardian-en.png" width="49%" alt="The Midboss fires a beam at Abrams"></a>
+  <a href="shot-en.png"><img src="shot-en.png" width="49%" alt="Abrams charges up a shot in Anime Mode"></a>
 </p>
 
 <h2>Download and play</h2>
